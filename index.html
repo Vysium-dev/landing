@@ -877,7 +877,7 @@
 <script>
 (function(){
   var SUPABASE_URL = 'https://yawmescwysecyrvyjyjy.supabase.co';
-  var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlhd21lc2N3eXNlY3lydnlqeWp5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUyNjQwOTYsImV4cCI6MjEwMDg0MDA5Nn0.WeTbbkX19HH6tkxOcxcw_xMjFVwIy6Jhzf9HDcPuKkE';
+  var SUPABASE_CLE_PUBLIQUE = 'CLE_A_COLLER_PAR_RAPHAEL';
 
   // Envoi direct à l'API de la base, sans bibliothèque : une seule requête POST, sans cookie
   // (credentials : omit), sans rien lire ni écrire dans le stockage du navigateur.
@@ -886,8 +886,7 @@
       method: 'POST',
       credentials: 'omit',
       headers: {
-        'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
+        'apikey': SUPABASE_CLE_PUBLIQUE,
         'Content-Type': 'application/json',
         'Prefer': 'return=minimal'
       },
