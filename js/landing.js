@@ -50,7 +50,7 @@
 // Liste d'attente
 (function(){
   var SUPABASE_URL = 'https://yawmescwysecyrvyjyjy.supabase.co';
-  var SUPABASE_CLE_PUBLIQUE = 'CLE_A_COLLER_PAR_RAPHAEL';
+  var SUPABASE_CLE_PUBLIQUE = 'sb_publishable_fDocFC7waAkEdTGc8_WMiQ_7lDrFMVp';
 
   // Envoi direct à l'API de la base, sans bibliothèque : une seule requête POST, sans cookie
   // (credentials : omit), sans rien lire ni écrire dans le stockage du navigateur.
